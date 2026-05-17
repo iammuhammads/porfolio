@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terranile — Technology Ecosystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page transition -->
+  <div class="pt" id="pt"><span class="pt__word">Terranile</span></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-bar" id="scroll-bar"></div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <img src="tt.png" alt="TerraNile" class="nav__logo-img" />
+    </div>
+    <ul class="nav__links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#terranile-section">Ecosystem</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+    <div class="nav__available">
+      <span class="nav__dot"></span>
+      Open to collaboration
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       HERO — White, bold, editorial
+  ════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero__top">
+      <div class="hero__tag">
+        <span class="tag-line"></span>
+        <span>Technology Ecosystem · Africa</span>
+      </div>
+      <div class="hero__headline-wrap">
+        <h1 class="hero__headline">
+          <span class="hline"><span class="hw">Building</span></span>
+          <span class="hline"><span class="hw italic">infrastructure</span></span>
+          <span class="hline"><span class="hw">for the</span> <span class="hw italic">next</span></span>
+          <span class="hline"><span class="hw">era.</span></span>
+        </h1>
+        <p class="hero__sub">
+          Five interconnected platforms across real estate, hospitality, mobility, finance, and intelligence systems. Built for Africa and the world.
+        </p>
+        <div class="hero__ctas">
+          <button class="btn-primary" id="cta-btn">View Selected Work</button>
+          <a href="#terranile-section" class="btn-ghost">Explore Ecosystem →</a>
+        </div>
+      </div>
+      <!-- Logo column filling the blank right area -->
+      <div class="hero__logo-col">
+        <div class="hero__logo-wrap">
+          <img src="tt.png" alt="Terranile" class="hero__logo-display" />
+          <div class="hero__logo-ring hero__logo-ring--1"></div>
+          <div class="hero__logo-ring hero__logo-ring--2"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- REAL product screenshots clearly visible in a row -->
+    <div class="hero__shots" id="hero-shots">
+      <div class="shot shot--1" id="shot1">
+        <img src="avan.png" alt="Avan Platform" />
+        <div class="shot__label">
+          <span class="shot__dot" style="background:#0044FF"></span>
+          Avan · Real Estate
+        </div>
+      </div>
+      <div class="shot shot--2" id="shot2">
+        <img src="avanbnb.png" alt="Avan'BNB Platform" />
+        <div class="shot__label">
+          <span class="shot__dot" style="background:#F59E0B"></span>
+          Avan'BNB · Hospitality
+        </div>
+      </div>
+      <div class="shot shot--3" id="shot3">
+        <img src="opex.png" alt="Opex Intelligence" />
+        <div class="shot__label">
+          <span class="shot__dot" style="background:#39FF14"></span>
+          Opex · Intelligence
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__stats">
+      <div class="stat"><span class="stat__n">5</span><span class="stat__l">Active Products</span></div>
+      <div class="stat__sep"></div>
+      <div class="stat"><span class="stat__n">3</span><span class="stat__l">Markets</span></div>
+      <div class="stat__sep"></div>
+      <div class="stat"><span class="stat__n">∞</span><span class="stat__l">Long-term Vision</span></div>
+    </div>
+  </section>
+
+  <!-- ─── MARQUEE ─── -->
+  <div class="marquee" id="marquee">
+    <div class="marquee__track">
+      <div class="marquee__inner">
+        <span>Real Estate</span><span class="m-dot">·</span>
+        <span>Hospitality</span><span class="m-dot">·</span>
+        <span>Automotive</span><span class="m-dot">·</span>
+        <span>AI Systems</span><span class="m-dot">·</span>
+        <span>Fintech</span><span class="m-dot">·</span>
+        <span>Infrastructure</span><span class="m-dot">·</span>
+        <span>Real Estate</span><span class="m-dot">·</span>
+        <span>Hospitality</span><span class="m-dot">·</span>
+        <span>Automotive</span><span class="m-dot">·</span>
+        <span>AI Systems</span><span class="m-dot">·</span>
+        <span>Fintech</span><span class="m-dot">·</span>
+        <span>Infrastructure</span><span class="m-dot">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── WORK INTRO ─── -->
+  <section id="work" class="work-intro">
+    <div class="wi-inner">
+      <div class="wi-left">
+        <span class="wi-eye">Selected Work</span>
+        <h2 class="wi-heading">Five products.<br/><em>One ecosystem.</em></h2>
+      </div>
+      <div class="wi-right">
+        <p>Each product addresses a distinct infrastructure gap in emerging markets. Together they form the connective tissue of a long-term technology vision built for scale, trust, and generational impact.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       01 — AVAN  [BLUE panel | SCREENSHOT]
+  ════════════════════════════════════════ -->
+  <section id="avan" class="proj" data-n="01">
+    <div class="proj__panel proj__panel--blue" id="avan-panel">
+      <div class="proj__panel-inner">
+        <div class="proj__meta">
+          <span class="proj__num">01</span>
+          <span class="proj__rule"></span>
+          <span class="proj__cat">Real Estate · Fintech</span>
+        </div>
+        <h2 class="proj__name">Avan</h2>
+        <p class="proj__tagline">Nigeria's most advanced property platform.</p>
+        <p class="proj__desc">A non-custodial real estate transaction platform with escrow infrastructure, installment systems, and property workflow automation — eliminating trust gaps between buyers, sellers, and developers across Africa.</p>
+        <div class="proj__tags">
+          <span>Escrow Infrastructure</span>
+          <span>Transaction Orchestration</span>
+          <span>React · Firebase</span>
+        </div>
+        <a href="#" class="proj__btn proj__btn--white">View Platform →</a>
+      </div>
+    </div>
+    <div class="proj__image" id="avan-img">
+      <img src="avan.png" alt="Avan Platform — Find your next home" />
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       02 — AVAN'BNB  [SCREENSHOT | AMBER panel]
+  ════════════════════════════════════════ -->
+  <section id="avanbnb" class="proj proj--flip" data-n="02">
+    <div class="proj__image proj__image--stack" id="avanbnb-img">
+      <img src="avanbnb.png" alt="Avan'BNB — Discover Africa's finest stays" class="img-main" />
+      <div class="img-float" id="bnb-float">
+        <img src="avannb1.png" alt="Avan'BNB Auth" />
+      </div>
+    </div>
+    <div class="proj__panel proj__panel--amber" id="avanbnb-panel">
+      <div class="proj__panel-inner">
+        <div class="proj__meta">
+          <span class="proj__num">02</span>
+          <span class="proj__rule"></span>
+          <span class="proj__cat">Hospitality · Travel</span>
+        </div>
+        <h2 class="proj__name">Avan'BNB</h2>
+        <p class="proj__tagline">Discover Africa's finest stays.</p>
+        <p class="proj__desc">A cinematic short-stay booking platform focused on Africa's premium accommodation market. Immersive discovery, secure booking, and local trust infrastructure — built to exceed global platforms on market knowledge.</p>
+        <div class="proj__tags proj__tags--dark">
+          <span>Short-term Stays</span>
+          <span>Booking Infrastructure</span>
+          <span>African Markets</span>
+        </div>
+        <a href="#" class="proj__btn proj__btn--black">Explore Platform →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       03 — COTORS  [full cinematic image]
+  ════════════════════════════════════════ -->
+  <section id="cotors" class="proj proj--cinematic" data-n="03">
+    <div class="cinematic-img">
+      <video class="cotors-vid" autoplay muted loop playsinline>
+        <source src="cotorsScreenRecording.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="cinematic-panel" id="cotors-panel">
+      <div class="proj__meta">
+        <span class="proj__num">03</span>
+        <span class="proj__rule proj__rule--light"></span>
+        <span class="proj__cat proj__cat--light">Automotive · Mobility</span>
+      </div>
+      <h2 class="proj__name proj__name--light">Cotors</h2>
+      <p class="proj__tagline proj__tagline--gold">Future-forward automotive presentation.</p>
+      <p class="proj__desc proj__desc--light">A premium automotive discovery platform built with cinematic visual standards. Vehicle showcases, mobility experiences, and brand storytelling designed for Africa's discerning automotive market.</p>
+      <div class="proj__tags proj__tags--outline">
+        <span>Automotive Discovery</span>
+        <span>Luxury Vehicles</span>
+        <span>Mobility</span>
+      </div>
+      <a href="#" class="proj__btn proj__btn--gold">View Platform →</a>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       04 — OPEX  [DARK panel | SCREENSHOT]
+  ════════════════════════════════════════ -->
+  <section id="opex" class="proj" data-n="04">
+    <div class="proj__panel proj__panel--dark" id="opex-panel">
+      <div class="proj__panel-inner">
+        <div class="proj__meta">
+          <span class="proj__num proj__num--lime">04</span>
+          <span class="proj__rule proj__rule--lime"></span>
+          <span class="proj__cat proj__cat--light">AI · Quantitative Intelligence</span>
+        </div>
+        <h2 class="proj__name proj__name--light">Opex<br/>Intelli</h2>
+        <p class="proj__tagline proj__tagline--lime">Institutional-grade intelligence infrastructure.</p>
+        <p class="proj__desc proj__desc--light">An enterprise AI decision system for quantitative trading, market analysis, and corporate intelligence. Bloomberg-level data density. Apple-level product design. Built for funds, family offices, and institutional operators.</p>
+        <div class="proj__tags proj__tags--lime-outline">
+          <span>Quantitative Systems</span>
+          <span>AI Orchestration</span>
+          <span>Enterprise</span>
+        </div>
+        <a href="#" class="proj__btn proj__btn--lime">Request Demo →</a>
+      </div>
+    </div>
+    <div class="proj__image proj__image--stack" id="opex-img">
+      <img src="opex.png" alt="Opex — Global Risk Intelligence" class="img-main" />
+      <div class="img-float img-float--tl" id="opex-float">
+        <img src="opex1.png" alt="Opex Intelli Landing" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       05 — TERRANILE  [Cartoon + Mini-Game]
+  ════════════════════════════════════════ -->
+  <section id="terranile-section" class="terranile-sec" data-n="05">
+    <div class="t-bg-orb t-bg-orb--1"></div>
+    <div class="t-bg-orb t-bg-orb--2"></div>
+
+    <!-- Header -->
+    <div class="t-header">
+      <div class="proj__meta proj__meta--center">
+        <span class="proj__num">05</span>
+        <span class="proj__rule proj__rule--light"></span>
+        <span class="proj__cat proj__cat--light">Parent Company · Ecosystem</span>
+      </div>
+      <h2 class="t-name">Terranile</h2>
+      <p class="t-tagline">Not a portfolio. An ecosystem.</p>
+    </div>
+
+    <!-- Story row: cartoon illustration + text -->
+    <div class="t-story-row">
+      <div class="t-illus-wrap">
+        <svg viewBox="0 0 340 300" xmlns="http://www.w3.org/2000/svg" fill="none" class="t-illus-svg">
+          <!-- Glow rings -->
+          <circle cx="170" cy="150" r="130" fill="rgba(123,47,255,0.07)"/>
+          <circle cx="170" cy="150" r="100" fill="none" stroke="rgba(123,47,255,0.12)" stroke-width="1" stroke-dasharray="5 4"/>
+          <!-- Connection dashes from corners to character -->
+          <line x1="52" y1="62"  x2="144" y2="128" stroke="rgba(255,255,255,0.13)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <line x1="288" y1="62" x2="196" y2="128" stroke="rgba(255,255,255,0.13)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <line x1="52" y1="238" x2="144" y2="182" stroke="rgba(255,255,255,0.13)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <line x1="288" y1="238" x2="196" y2="182" stroke="rgba(255,255,255,0.13)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <!-- TOP-LEFT: Avan (blue house) -->
+          <g transform="translate(52,58)">
+            <circle r="34" fill="#0044FF"/>
+            <path d="M -14 4 L 0 -13 L 14 4 Z" fill="white"/>
+            <rect x="-10" y="4" width="20" height="13" rx="2" fill="white" opacity="0.9"/>
+            <rect x="-3" y="9" width="6" height="8" fill="#0044FF"/>
+            <text y="30" text-anchor="middle" font-size="8" fill="rgba(255,255,255,0.9)" font-weight="700" font-family="DM Sans,sans-serif">AVAN</text>
+          </g>
+          <!-- TOP-RIGHT: Avan'BNB (amber globe) -->
+          <g transform="translate(288,58)">
+            <circle r="34" fill="#F59E0B"/>
+            <circle r="14" fill="rgba(255,255,255,0.18)" stroke="white" stroke-width="1.5"/>
+            <path d="M -14 0 Q 0 -6 14 0 Q 0 6 -14 0" stroke="white" stroke-width="1" fill="none"/>
+            <line x1="0" y1="-14" x2="0" y2="14" stroke="white" stroke-width="1"/>
+            <text y="30" text-anchor="middle" font-size="7.5" fill="rgba(255,255,255,0.9)" font-weight="700" font-family="DM Sans,sans-serif">BNB</text>
+          </g>
+          <!-- BOTTOM-LEFT: Cotors (gold car) -->
+          <g transform="translate(52,242)">
+            <circle r="34" fill="#C9A96E"/>
+            <rect x="-14" y="-3" width="28" height="10" rx="3" fill="white"/>
+            <path d="M -9 -3 L -6 -12 L 8 -12 L 12 -3" fill="white" opacity="0.9"/>
+            <circle cx="-7" cy="8" r="5" fill="#C9A96E" stroke="white" stroke-width="1.5"/>
+            <circle cx="7" cy="8" r="5" fill="#C9A96E" stroke="white" stroke-width="1.5"/>
+            <text y="30" text-anchor="middle" font-size="7" fill="rgba(255,255,255,0.9)" font-weight="700" font-family="DM Sans,sans-serif">COTORS</text>
+          </g>
+          <!-- BOTTOM-RIGHT: Opex (dark/lime chart) -->
+          <g transform="translate(288,242)">
+            <circle r="34" fill="#0A0A0A"/>
+            <circle r="32" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.55"/>
+            <rect x="-11" y="6"  width="7" height="7"  rx="1" fill="#39FF14"/>
+            <rect x="-2"  y="-1" width="7" height="14" rx="1" fill="#39FF14" opacity="0.75"/>
+            <rect x="7"   y="-8" width="7" height="21" rx="1" fill="#39FF14"/>
+            <text y="30" text-anchor="middle" font-size="8" fill="#39FF14" font-weight="700" font-family="DM Sans,sans-serif">OPEX</text>
+          </g>
+          <!-- CHARACTER — body -->
+          <rect x="148" y="172" width="44" height="46" rx="13" fill="#7B2FFF"/>
+          <path d="M 158 172 Q 170 180 182 172" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" fill="none"/>
+          <!-- Arms -->
+          <rect x="118" y="182" width="34" height="11" rx="5.5" fill="#7B2FFF" transform="rotate(-14 135 187)"/>
+          <rect x="188" y="182" width="34" height="11" rx="5.5" fill="#7B2FFF" transform="rotate(14 205 187)"/>
+          <!-- Hands -->
+          <circle cx="129" cy="198" r="7" fill="#F0B090"/>
+          <circle cx="211" cy="198" r="7" fill="#F0B090"/>
+          <!-- Glowing Terranile orb in hands -->
+          <circle cx="170" cy="208" r="16" fill="rgba(123,47,255,0.28)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <circle cx="170" cy="208" r="10" fill="rgba(123,47,255,0.7)"/>
+          <text x="170" y="212" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="Playfair Display,serif">T</text>
+          <!-- Head -->
+          <circle cx="170" cy="146" r="31" fill="#F0B090"/>
+          <!-- Hair -->
+          <path d="M 141 142 Q 139 118 150 107 Q 160 99 170 99 Q 180 99 190 107 Q 201 118 199 142" fill="#1a0060"/>
+          <!-- Ears -->
+          <ellipse cx="140" cy="148" rx="5" ry="7" fill="#E8A078"/>
+          <ellipse cx="200" cy="148" rx="5" ry="7" fill="#E8A078"/>
+          <!-- Eyes -->
+          <circle cx="160" cy="145" r="4.5" fill="#1a0060"/>
+          <circle cx="180" cy="145" r="4.5" fill="#1a0060"/>
+          <circle cx="161.5" cy="143.5" r="1.8" fill="white"/>
+          <circle cx="181.5" cy="143.5" r="1.8" fill="white"/>
+          <!-- Smile -->
+          <path d="M 161 158 Q 170 166 179 158" stroke="#C07850" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- Sparkles -->
+          <circle cx="94" cy="130" r="2.5" fill="rgba(255,255,255,0.5)"/>
+          <circle cx="92" cy="118" r="1.5" fill="rgba(255,255,255,0.35)"/>
+          <circle cx="248" cy="140" r="2" fill="rgba(255,255,255,0.45)"/>
+          <circle cx="256" cy="128" r="1.5" fill="rgba(255,255,255,0.3)"/>
+          <circle cx="172" cy="36" r="2" fill="rgba(255,255,255,0.4)"/>
+        </svg>
+      </div>
+      <div class="t-story-text">
+        <p class="t-desc">Terranile is the parent infrastructure connecting every product. Real estate, hospitality, mobility, intelligence — each platform is a node in a larger system designed for long-term compounding across African and global markets.</p>
+        <div class="t-pills">
+          <span class="t-pill" style="--c:#0044FF"><span class="t-pill-dot" style="background:#0044FF"></span>Avan · Real Estate</span>
+          <span class="t-pill" style="--c:#F59E0B"><span class="t-pill-dot" style="background:#F59E0B"></span>Avan'BNB · Hospitality</span>
+          <span class="t-pill" style="--c:#C9A96E"><span class="t-pill-dot" style="background:#C9A96E"></span>Cotors · Automotive</span>
+          <span class="t-pill" style="--c:#39FF14"><span class="t-pill-dot" style="background:#39FF14"></span>Opex · Intelligence</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── MINI-GAME: Ecosystem Builder ─── -->
+    <div class="t-game-zone">
+      <div class="t-game-hdr">
+        <span class="t-game-badge">🎮 Interactive</span>
+        <h3 class="t-game-title">Ecosystem Builder</h3>
+        <p class="t-game-sub">Click each product to launch it into the Terranile orbit</p>
+      </div>
+
+      <div class="t-arena" id="t-arena">
+        <!-- SVG: orbit ring + connection lines -->
+        <svg class="tg-overlay-svg" xmlns="http://www.w3.org/2000/svg">
+          <circle id="tg-orbit-ring" cx="50%" cy="50%" r="160" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1.5" stroke-dasharray="7 5"/>
+          <line class="tg-conn" id="tgconn-avan"    stroke="#0044FF" stroke-width="1.5" stroke-dasharray="400" stroke-dashoffset="400"/>
+          <line class="tg-conn" id="tgconn-avanbnb" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="400" stroke-dashoffset="400"/>
+          <line class="tg-conn" id="tgconn-cotors"  stroke="#C9A96E" stroke-width="1.5" stroke-dasharray="400" stroke-dashoffset="400"/>
+          <line class="tg-conn" id="tgconn-opex"    stroke="#39FF14" stroke-width="1.5" stroke-dasharray="400" stroke-dashoffset="400"/>
+        </svg>
+
+        <!-- Central Terranile hub -->
+        <div class="tg-hub" id="tg-hub">
+          <div class="tg-hub-inner">
+            <img src="tt.png" class="tg-hub-logo" alt="Terranile" />
+          </div>
+          <div class="tg-hub-glow"></div>
+        </div>
+
+        <!-- Product bubbles (initial positions set by JS) -->
+        <div class="tg-bubble" id="tgb-avan">
+          <div class="tgb-body" style="background:#0044FF">
+            <span class="tgb-icon">🏡</span>
+            <span class="tgb-label">Avan</span>
+          </div>
+          <div class="tgb-tooltip">Real Estate · Fintech</div>
+        </div>
+
+        <div class="tg-bubble" id="tgb-avanbnb">
+          <div class="tgb-body" style="background:#F59E0B">
+            <span class="tgb-icon">🌴</span>
+            <span class="tgb-label">BNB</span>
+          </div>
+          <div class="tgb-tooltip">Hospitality · Travel</div>
+        </div>
+
+        <div class="tg-bubble" id="tgb-cotors">
+          <div class="tgb-body" style="background:#C9A96E">
+            <span class="tgb-icon">🚗</span>
+            <span class="tgb-label">Cotors</span>
+          </div>
+          <div class="tgb-tooltip">Automotive · Mobility</div>
+        </div>
+
+        <div class="tg-bubble" id="tgb-opex">
+          <div class="tgb-body" style="background:#0A0A0A; outline: 2px solid #39FF14; outline-offset:-2px">
+            <span class="tgb-icon">📡</span>
+            <span class="tgb-label" style="color:#39FF14">Opex</span>
+          </div>
+          <div class="tgb-tooltip">AI · Intelligence</div>
+        </div>
+
+        <!-- Win overlay -->
+        <div class="tg-win" id="tg-win">
+          <div class="tgw-inner">
+            <div class="tgw-badge">🏆</div>
+            <h3 class="tgw-title">Ecosystem Active!</h3>
+            <p class="tgw-body">All products are live in the Terranile orbit. The infrastructure is connected.</p>
+            <button class="tgw-reset" id="tgw-reset">Play Again ↺</button>
+          </div>
+        </div>
+        <canvas class="tg-confetti" id="tg-confetti"></canvas>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="t-progress-area">
+        <div class="t-prog-bar-wrap">
+          <div class="t-prog-bar" id="t-prog-bar"></div>
+        </div>
+        <p class="t-prog-label"><span id="t-prog-count">0</span>/4 Products Launched</p>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="t-stats">
+      <div class="t-stat"><span class="t-stat-n">5</span><span class="t-stat-l">Products</span></div>
+      <div class="t-stat-sep"></div>
+      <div class="t-stat"><span class="t-stat-n">3</span><span class="t-stat-l">Markets</span></div>
+      <div class="t-stat-sep"></div>
+      <div class="t-stat"><span class="t-stat-n">∞</span><span class="t-stat-l">Vision</span></div>
+      <div class="t-stat-sep"></div>
+      <div class="t-stat"><span class="t-stat-n">2025</span><span class="t-stat-l">Founded</span></div>
+    </div>
+  </section>
+
+  <!-- ─── NDA ─── -->
+  <section id="nda" class="nda">
+    <div class="nda-inner">
+      <div class="nda-top">
+        <div class="nda-num" id="nda-count">12+</div>
+        <div class="nda-heading">Additional projects<br/>under confidentiality.</div>
+      </div>
+      <p class="nda-body">Twelve additional engagements spanning enterprise infrastructure, regulated financial systems, and emerging market platforms cannot be displayed here. Available for review under mutual NDA with qualified institutions, investors, and partners.</p>
+      <div class="nda-tags">
+        <span>Enterprise Infrastructure</span>
+        <span>Regulated Finance</span>
+        <span>Government Systems</span>
+        <span>B2B SaaS</span>
+      </div>
+      <a href="mailto:muhammadahmadsama03@gmail.com" class="nda-btn">Request NDA Review →</a>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer id="footer" class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="tt.png" class="footer__logo-img" alt="Terranile" />
+        </div>
+        <p>Building infrastructure for the next era.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Products</h4>
+          <a href="#avan">Avan</a>
+          <a href="#avanbnb">Avan'BNB</a>
+          <a href="#cotors">Cotors</a>
+          <a href="#opex">Opex Intelli</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#terranile-section">Ecosystem</a>
+          <a href="#">Careers</a>
+          <a href="mailto:muhammadahmadsama03@gmail.com">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Terranile. All rights reserved.</span>
+      <span>Lagos · Nairobi · London</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
